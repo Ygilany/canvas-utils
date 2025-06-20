@@ -9,8 +9,6 @@ export const IT2053C_Modules = [
     publish_final_grade: false,
     prerequisite_module_ids: [],
     published: true,
-    items_count: 11,
-    items_url: 'https://uc.instructure.com/api/v1/courses/1792198/modules/8564296/items'
   },
   {
     id: 8571252,
@@ -22,8 +20,6 @@ export const IT2053C_Modules = [
     publish_final_grade: false,
     prerequisite_module_ids: [],
     published: false,
-    items_count: 0,
-    items_url: 'https://uc.instructure.com/api/v1/courses/1792198/modules/8571252/items'
   },
   {
     id: 8571254,
@@ -35,8 +31,6 @@ export const IT2053C_Modules = [
     publish_final_grade: false,
     prerequisite_module_ids: [],
     published: false,
-    items_count: 0,
-    items_url: 'https://uc.instructure.com/api/v1/courses/1792198/modules/8571254/items'
   },
   {
     id: 8571256,
@@ -48,8 +42,6 @@ export const IT2053C_Modules = [
     publish_final_grade: false,
     prerequisite_module_ids: [],
     published: false,
-    items_count: 0,
-    items_url: 'https://uc.instructure.com/api/v1/courses/1792198/modules/8571256/items'
   },
   {
     id: 8571258,
@@ -61,8 +53,6 @@ export const IT2053C_Modules = [
     publish_final_grade: false,
     prerequisite_module_ids: [],
     published: false,
-    items_count: 0,
-    items_url: 'https://uc.instructure.com/api/v1/courses/1792198/modules/8571258/items'
   },
   {
     id: 8571260,
@@ -74,8 +64,6 @@ export const IT2053C_Modules = [
     publish_final_grade: false,
     prerequisite_module_ids: [],
     published: false,
-    items_count: 0,
-    items_url: 'https://uc.instructure.com/api/v1/courses/1792198/modules/8571260/items'
   },
   {
     id: 8571262,
@@ -87,8 +75,6 @@ export const IT2053C_Modules = [
     publish_final_grade: false,
     prerequisite_module_ids: [],
     published: false,
-    items_count: 0,
-    items_url: 'https://uc.instructure.com/api/v1/courses/1792198/modules/8571262/items'
   },
   {
     id: 8571264,
@@ -100,8 +86,6 @@ export const IT2053C_Modules = [
     publish_final_grade: false,
     prerequisite_module_ids: [],
     published: false,
-    items_count: 0,
-    items_url: 'https://uc.instructure.com/api/v1/courses/1792198/modules/8571264/items'
   },
   {
     id: 8571266,
@@ -113,8 +97,6 @@ export const IT2053C_Modules = [
     publish_final_grade: false,
     prerequisite_module_ids: [],
     published: false,
-    items_count: 0,
-    items_url: 'https://uc.instructure.com/api/v1/courses/1792198/modules/8571266/items'
   },
   {
     id: 8571268,
@@ -126,8 +108,6 @@ export const IT2053C_Modules = [
     publish_final_grade: false,
     prerequisite_module_ids: [],
     published: false,
-    items_count: 0,
-    items_url: 'https://uc.instructure.com/api/v1/courses/1792198/modules/8571268/items'
   },
   {
     id: 8571270,
@@ -139,8 +119,6 @@ export const IT2053C_Modules = [
     publish_final_grade: false,
     prerequisite_module_ids: [],
     published: false,
-    items_count: 0,
-    items_url: 'https://uc.instructure.com/api/v1/courses/1792198/modules/8571270/items'
   },
   {
     id: 8571272,
@@ -152,8 +130,6 @@ export const IT2053C_Modules = [
     publish_final_grade: false,
     prerequisite_module_ids: [],
     published: false,
-    items_count: 0,
-    items_url: 'https://uc.instructure.com/api/v1/courses/1792198/modules/8571272/items'
   },
   {
     id: 8571274,
@@ -165,8 +141,6 @@ export const IT2053C_Modules = [
     publish_final_grade: false,
     prerequisite_module_ids: [],
     published: false,
-    items_count: 0,
-    items_url: 'https://uc.instructure.com/api/v1/courses/1792198/modules/8571274/items'
   },
   {
     id: 8571276,
@@ -178,8 +152,6 @@ export const IT2053C_Modules = [
     publish_final_grade: false,
     prerequisite_module_ids: [],
     published: false,
-    items_count: 0,
-    items_url: 'https://uc.instructure.com/api/v1/courses/1792198/modules/8571276/items'
   },
   {
     id: 8571278,
@@ -191,8 +163,6 @@ export const IT2053C_Modules = [
     publish_final_grade: false,
     prerequisite_module_ids: [],
     published: false,
-    items_count: 0,
-    items_url: 'https://uc.instructure.com/api/v1/courses/1792198/modules/8571278/items'
   },
   {
     id: 8564310,
@@ -204,8 +174,6 @@ export const IT2053C_Modules = [
     publish_final_grade: false,
     prerequisite_module_ids: [],
     published: false,
-    items_count: 2,
-    items_url: 'https://uc.instructure.com/api/v1/courses/1792198/modules/8564310/items'
   },
   {
     id: 8564320,
@@ -217,8 +185,6 @@ export const IT2053C_Modules = [
     publish_final_grade: false,
     prerequisite_module_ids: [],
     published: false,
-    items_count: 3,
-    items_url: 'https://uc.instructure.com/api/v1/courses/1792198/modules/8564320/items'
   },
   {
     id: 8564306,
@@ -230,7 +196,5 @@ export const IT2053C_Modules = [
     publish_final_grade: false,
     prerequisite_module_ids: [],
     published: false,
-    items_count: 1,
-    items_url: 'https://uc.instructure.com/api/v1/courses/1792198/modules/8564306/items'
   }
 ]
