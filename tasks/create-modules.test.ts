@@ -1,4 +1,5 @@
 import 'dotenv/config';
+console.log(process.env.CANVAS_API_KEY);
 
 describe('Environment Variables', () => {
   test('should be able to read CANVAS_API_KEY from .env file', () => {
@@ -35,7 +36,7 @@ describe('Main Application', () => {
   test('should be able to import and run the main application', () => {
     // Test that the main application can be imported without errors
     expect(() => {
-      require('./index.ts');
+      require('./create-modules.ts');
     }).not.toThrow();
   });
 
@@ -45,7 +46,7 @@ describe('Main Application', () => {
     
     jest.isolateModules(() => {
       // Import the module in isolation
-      require('./index.ts');
+      require('./create-modules.ts');
     });
     
     // Verify that console.log was called with the environment variable

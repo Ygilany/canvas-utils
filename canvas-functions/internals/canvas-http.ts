@@ -13,12 +13,15 @@ const getRequest = (url: string) => fetch(`${baseUrl}${url}`, {
 
 const postRequest = (url: string, body: any) => fetch(`${baseUrl}${url}`, {
   'method': 'POST',
-  'body': body,
+  'body': JSON.stringify(body),
   'headers': {
     'Authorization': 'Bearer ' + token,
     'Content-Type': 'application/json'
   }
-}).then(response => response)
+}).then(response => response).catch(error => {
+  console.error(error);
+  throw error;
+});
 
 const putRequest = (url: string, body: any) => fetch(`${baseUrl}${url}`, {
   'method': 'PUT',
