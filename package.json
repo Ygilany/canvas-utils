@@ -3,9 +3,10 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "start": "tsx index.ts",
-    "dev": "tsx watch index.ts",
-    "test": "jest"
+    "test": "jest",
+    "create:quiz": "tsx tasks/create-quiz.ts",
+    "create:modules": "tsx tasks/create-modules.ts",
+    "get:quiz": "tsx tasks/get-quiz.ts"
   },
   "author": "",
   "license": "ISC",

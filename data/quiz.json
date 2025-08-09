@@ -1,0 +1,144 @@
+{
+  "quiz": {
+    "title": "💯 Quiz: JavaScript Warm-up",
+    "description": "This short quiz checks your understanding of JavaScript basics such as variables, types, operators, functions, and basic DOM interactions. These are essential building blocks for making web games.",
+    "quiz_type": "assignment",
+    "time_limit": null,
+    "shuffle_answers": false,
+    "allowed_attempts": 1,
+    "one_question_at_a_time": false,
+    "show_correct_answers": true,
+    "scoring_policy": "keep_highest",
+    "due_at": "2025-09-07T23:59:00-04:00",
+    "published": true
+  },
+  "questions": [
+    {
+      "type": "multiple_choice",
+      "name": "Q1",
+      "text": "Which of the following is the correct way to declare a variable in JavaScript?",
+      "points_possible": 1,
+      "answers": [
+        { "html": "<pre>var x = 10;</pre>", "correct": false },
+        { "html": "<pre>let x = 10;</pre>", "correct": true },
+        { "html": "<pre>const x := 10;</pre>", "correct": false },
+        { "html": "<pre>x = 10;</pre>", "correct": false },
+        { "html": "<pre>variable x = 10;</pre>", "correct": false }
+      ]
+    },
+    {
+      "type": "multiple_answers_question",
+      "name": "Q2",
+      "text": "<p>Which of the following would satisfy the following:</p>\n<ul>\n<li><span>adds 2 numbers</span></li>\n<li><span>rounds the result to the 2 decimal points</span></li>\n<li><span>return the data as a number</span></li>\n</ul>\n<p><span>(Choose all that applies - Check the documentation)</span></p>",
+      "points_possible": 1,
+      "answers": [
+        { "html": "<pre>const result = (Number(12.321 + 1242.2)).toFixed(2);</pre>", "correct": false },
+        { "html": "<pre>const result = Number((12.321 + 1242.2).toFixed(2));</pre>", "correct": true },
+        { "html": "<pre>const result = 12.321 + 1242.2;</pre>", "correct": false },
+        { "html": "<pre>const result = (12.321).toFixed(2) + (1242.2).toFixed(2);</pre>", "correct": false },
+        { "html": "<pre>const result = (12.321 + 1242.2).toFixed(2);</pre>", "correct": false }
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "name": "Q3",
+      "text": "<div>What's the output of the following code?</div><pre>let x = 10;<br>let y = '10';<br>console.log(x == y);</pre>",
+      "points_possible": 1,
+      "answers": [
+        { "html": "<pre>true</pre>", "correct": true },
+        { "html": "<pre>false</pre>", "correct": false },
+        { "html": "<pre>undefined</pre>", "correct": false },
+        { "html": "<pre>null</pre>", "correct": false },
+        { "text": "throws an error", "correct": false }
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "name": "Q4",
+      "text": "<div>What's the output of the following code?</div><pre>let x = 10;<br>let y = '10';<br>console.log(x === y);</pre>",
+      "points_possible": 1,
+      "answers": [
+        { "html": "<pre>true</pre>", "correct": false },
+        { "html": "<pre>false</pre>", "correct": true },
+        { "html": "<pre>undefined</pre>", "correct": false },
+        { "html": "<pre>null</pre>", "correct": false },
+        { "text": "throws an error", "correct": false }
+      ]
+    },
+    {
+      "type": "multiple_answers_question",
+      "name": "Q5",
+      "text": "Which of the following creates a new function?",
+      "points_possible": 1,
+      "answers": [
+        { "html": "<pre>const greet = function() {alert('hi'); };</pre>", "correct": true },
+        { "html": "<pre>function greet() {alert('hi'); };</pre>", "correct": true },
+        { "html": "<pre>const greet = () => {alert('hi'); };</pre>", "correct": false },
+        { "html": "<pre>greet: function() {alert('hi'); };</pre>", "correct": false },
+        { "html": "<pre>greet: () => {alert('hi'); };</pre>", "correct": true }
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "name": "Q6",
+      "text": "Which array method is used to add an item to the end of an array?",
+      "points_possible": 1,
+      "answers": [
+        { "html": "<pre>push()</pre>", "correct": true },
+        { "html": "<pre>pop()</pre>", "correct": false },
+        { "html": "<pre>shift()</pre>", "correct": false },
+        { "html": "<pre>unshift()</pre>", "correct": false }
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "name": "Q7",
+      "text": "Which array method is used to remove the last item from an array?",
+      "points_possible": 1,
+      "answers": [
+        { "html": "<pre>push()</pre>", "correct": false },
+        { "html": "<pre>pop()</pre>", "correct": true },
+        { "html": "<pre>shift()</pre>", "correct": false },
+        { "html": "<pre>unshift()</pre>", "correct": false }
+      ]
+    },
+    {
+      "type": "multiple_answers_question",
+      "name": "Q8",
+      "text": "Which are the correct “if” statements to execute certain code if “x” is equal to 2?",
+      "points_possible": 1,
+      "answers": [
+        { "html": "<pre>if (x 2) {console.log('x is 2');}</pre>", "correct": false },
+        { "html": "<pre>if (x = 2) {console.log('x is 2');}</pre>", "correct": false },
+        { "html": "<pre>if (x === 2) {console.log('x is 2');}</pre>", "correct": true },
+        { "html": "<pre>if (x !== 2) {console.log('x is 2');}</pre>", "correct": false }
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "name": "Q9",
+      "text": "What's the output for the following code: <pre>const str = `Mozilla`;<br/> console.log(str.substring(2));</pre>",
+      "points_possible": 1,
+      "answers": [
+        { "html": "<pre>z</pre>", "correct": false },
+        { "html": "<pre>zilla</pre>", "correct": true },
+        { "html": "<pre>oz</pre>", "correct": false },
+        { "html": "<pre>This is not a function</pre>", "correct": false }
+      ]
+    },
+    {
+      "type": "multiple_answers_question",
+      "name": "Q10",
+      "text": "How can you access the second element of an array? (select all that apply)",
+      "points_possible": 1,
+      "answers": [
+        { "html": "<pre>array[1]</pre>", "correct": true },
+        { "html": "<pre>array.2</pre>", "correct": false },
+        { "html": "<pre>array[2]</pre>", "correct": false },
+        { "html": "<pre>array.at(2)</pre>", "correct": false },
+        { "html": "<pre>array.at(1)</pre>", "correct": true },
+        { "html": "<pre>array.indexOf(1)</pre>", "correct": false }
+      ]
+    }
+  ]
+}
