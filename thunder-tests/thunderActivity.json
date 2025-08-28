@@ -1,0 +1,103 @@
+[
+    {
+        "_id": "3e0d0019-d1bb-40a7-b16b-b545acb7ff5f",
+        "colId": "history",
+        "containerId": "",
+        "name": "get_submissions",
+        "url": "https://uc.instructure.com/api/v1/courses/{course}/quizzes/{quiz}/submissions?include[]=submission&include[]=submission_history&include[]=user",
+        "method": "GET",
+        "sortNum": 0,
+        "created": "2025-08-28T20:13:04.825Z",
+        "modified": "2025-08-28T20:49:39.244Z",
+        "headers": [
+            {
+                "name": "Content-Type",
+                "value": "application/json"
+            },
+            {
+                "name": "Authorization",
+                "value": "Bearer 1109~HcewUFGntRCf6HhY9WeUez4wxV4EMtnPMX9DrxJUKZGF69cYrDTrvz6HU9TXNnry"
+            },
+            {
+                "name": "Accept",
+                "value": "*/*",
+                "isDisabled": true
+            },
+            {
+                "name": "User-Agent",
+                "value": "Thunder Client (https://www.thunderclient.com)",
+                "isDisabled": true
+            }
+        ],
+        "params": [
+            {
+                "name": "course",
+                "value": "1807548",
+                "isPath": true
+            },
+            {
+                "name": "quiz",
+                "value": "5630579",
+                "isPath": true
+            },
+            {
+                "name": "include[]",
+                "value": "submission",
+                "isPath": false
+            },
+            {
+                "name": "include[]",
+                "value": "submission_history",
+                "isPath": false
+            },
+            {
+                "name": "include[]",
+                "value": "user",
+                "isPath": false
+            }
+        ]
+    },
+    {
+        "_id": "8cc73f00-f3c0-48c7-b85a-aa01c2979f75",
+        "colId": "history",
+        "containerId": "",
+        "name": "https://uc.instructure.com/api/v1/quiz_submissions/{quiz}?include[]=quiz_question",
+        "url": "https://uc.instructure.com/api/v1/quiz_submissions/{quiz}/questions?include[]=quiz_question",
+        "method": "GET",
+        "sortNum": 0,
+        "created": "2025-08-28T20:23:24.055Z",
+        "modified": "2025-08-28T20:43:42.754Z",
+        "headers": [
+            {
+                "name": "Content-Type",
+                "value": "application/json"
+            },
+            {
+                "name": "Authorization",
+                "value": "Bearer 1109~HcewUFGntRCf6HhY9WeUez4wxV4EMtnPMX9DrxJUKZGF69cYrDTrvz6HU9TXNnry"
+            },
+            {
+                "name": "Accept",
+                "value": "*/*",
+                "isDisabled": true
+            },
+            {
+                "name": "User-Agent",
+                "value": "Thunder Client (https://www.thunderclient.com)",
+                "isDisabled": true
+            }
+        ],
+        "params": [
+            {
+                "name": "quiz",
+                "value": "52341082",
+                "isPath": true
+            },
+            {
+                "name": "include[]",
+                "value": "quiz_question",
+                "isPath": false
+            }
+        ]
+    }
+]
