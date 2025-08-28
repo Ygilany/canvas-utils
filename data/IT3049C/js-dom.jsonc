@@ -1,0 +1,165 @@
+// Created quiz 5666143
+// Created question 1: id=78616822
+// Created question 2: id=78616824
+// Created question 3: id=78616826
+// Created question 4: id=78616828
+// Created question 5: id=78616830
+// Created question 6: id=78616832
+// Created question 7: id=78616834
+// Created question 8: id=78616836
+// Created question 9: id=78616838
+// Created question 10: id=78616840
+{
+  "quiz": {
+    "title": "💯 Quiz: DOM, Forms, and Storage",
+    "quiz_type": "assignment",
+    "time_limit": null,
+    "shuffle_answers": false,
+    "allowed_attempts": 1,
+    "one_question_at_a_time": false,
+    "show_correct_answers": true,
+    "scoring_policy": "keep_highest",
+    "due_at": "2025-09-14T23:59:00-04:00",
+    "published": true
+  },
+  "questions": [
+    {
+      "type": "multiple_choice",
+      "name": "Q1",
+      "text": "Which method returns the first matching element in the DOM?",
+      "points_possible": 1,
+      "answers": [
+        { "html": "<pre>document.querySelectorAll()</pre>", "correct": false },
+        { "html": "<pre>document.getElementById()</pre>", "correct": false },
+        { "html": "<pre>document.querySelector()</pre>", "correct": true },
+        { "html": "<pre>document.getElementsByClassName()</pre>", "correct": false }
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "name": "Q2",
+      "text": "<div>Which statement about <code>localStorage</code> is true?</div>",
+      "points_possible": 1,
+      "answers": [
+        { "text": "Data persists after closing the browser.", "correct": true },
+        { "text": "Data is cleared when the tab is closed.", "correct": false },
+        { "text": "Data is stored only for the duration of the session.", "correct": false },
+        { "text": "Data is stored on the server.", "correct": false }
+      ]
+    },
+    {
+      "type": "multiple_answers_question",
+      "name": "Q3",
+      "text": "Which of the following are valid ways to select an element with <code>id=\"score\"</code>?",
+      "points_possible": 1,
+      "answers": [
+        { "html": "<pre>document.getElementById('score')</pre>", "correct": true },
+        { "html": "<pre>document.getElementsByName('score')</pre>", "correct": false },
+        { "html": "<pre>document.querySelector('score')</pre>", "correct": false },
+        { "html": "<pre>document.querySelector('#score')</pre>", "correct": true }
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "name": "Q4",
+      "text": "Give the following code<br/><pre>localStorage.setItem('player', 'Alex');<br/>sessionStorage.setItem('score', 10);</pre><br />Which statement is true?",
+      "points_possible": 1,
+      "answers": [
+        { "text": "Both values will persist indefinitely.", "correct": false },
+        { "text": "Both values will be cleared when the tab is closed.", "correct": false },
+        { "text": "Only <code>player</code> will persist across browser restarts.", "correct": true },
+        { "text": "Only <code>score</code> will persist across browser restarts.", "correct": false }
+      ]
+    },
+    {
+      "type": "multiple_answers_question",
+      "name": "Q5",
+      "text": "Which of the following are valid <code>localStorage</code> methods?",
+      "points_possible": 1,
+      "answers": [
+        { "text": "localStorage.setItem()", "correct": true },
+        { "text": "localStorage.getItem()", "correct": true },
+        { "text": "localStorage.deleteItem()", "correct": false },
+        { "text": "localStorage.removeItem()", "correct": true },
+        { "text": "localStorage.clear()", "correct": true }
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "name": "Q6",
+      "text": "What will be logged in the console?<pre><input id=\"username\" value=\"Chris\"><br/><script><br/>const input = document.getElementById('username');<br/>console.log(input.value);<br/></script></pre>",
+      "points_possible": 1,
+      "answers": [
+        { "html": "<pre>undefined</pre>", "correct": false },
+        { "html": "<pre>Chris</pre>", "correct": true },
+        { "html": "<pre>null</pre>", "correct": false },
+        { "html": "<pre>This is not a function</pre>", "correct": false }
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "name": "Q7",
+      "text": "Which input type allows multiple selections?",
+      "points_possible": 1,
+      "answers": [
+        { "text": "checkbox", "correct": true },
+        { "text": "radio", "correct": false },
+        { "text": "text", "correct": false },
+        { "text": "password", "correct": false }
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "name": "Q8",
+      "text": "What method is used to listen for DOM events?",
+      "points_possible": 1,
+      "answers": [
+        { "html": "<pre>subscribeToEvent()</pre>", "correct": false },
+        { "html": "<pre>attachEventListener()</pre>", "correct": false },
+        { "html": "<pre>addEventListener()</pre>", "correct": true },
+        { "html": "<pre>attachEvent()</pre>", "correct": false },
+        { "html": "<pre>onEvent()</pre>", "correct": false }
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "name": "Q9",
+      "text": "What is the correct way to add an event listener to a button?",
+      "points_possible": 1,
+      "answers": [
+        {
+          "html": "<pre>button.addEventListener('click', function() { console.log('Button clicked'); });</pre>",
+          "correct": true
+        },
+        {
+          "html": "<pre>button.addEventListener('click', console.log('Button clicked'));</pre>",
+          "correct": false
+        },
+        {
+          "html": "<pre>button.addEventListener = ('click', function() { console.log('Button clicked'); });</pre>",
+          "correct": false
+        },
+        {
+          "html": "<pre>button.on('click', function() { console.log('Button clicked'); });</pre>",
+          "correct": false
+        },
+        {
+          "html": "<pre>addEventListener(button, 'click', function() { console.log('Button clicked'); });</pre>",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "name": "Q11",
+      "text": "Which HTML attribute is required for a form field to be included in a FormData object?",
+      "points_possible": 1,
+      "answers": [
+        { "html": "id", "correct": false },
+        { "html": "name", "correct": true },
+        { "html": "type", "correct": false },
+        { "html": "value", "correct": false }
+      ]
+    }
+  ]
+}
