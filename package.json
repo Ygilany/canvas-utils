@@ -6,7 +6,8 @@
     "test": "jest",
     "create:quiz": "tsx tasks/create-quiz.ts",
     "create:modules": "tsx tasks/create-modules.ts",
-    "get:quiz": "tsx tasks/get-quiz.ts"
+    "get:quiz": "tsx tasks/get-quiz.ts",
+    "get:survey-results": "tsx tasks/get-survey-results.ts"
   },
   "author": "",
   "license": "ISC",
