@@ -19,6 +19,17 @@ function parseArgs(argv: string[]): Args {
   return args
 }
 
+async function getSurveyQuestions(courseId: string, surveyId: string) {
+  const questionsResponse = await get(`/courses/${courseId}/quizzes/${surveyId}/questions`)
+  if (!questionsResponse.ok) {
+    const text = await questionsResponse.text()
+    throw new Error(`Failed to fetch survey questions for ${surveyId}: ${questionsResponse.status} ${questionsResponse.statusText} - ${text}`)
+  }
+  
+  const questions = await questionsResponse.json()
+  return questions
+}
+
 async function getSurveyResponses(courseId: string, surveyId: string) {
   console.log(`Fetching submissions for survey ID: ${surveyId}`)
   
@@ -51,22 +62,41 @@ async function getSurveyResponses(courseId: string, surveyId: string) {
   return submissions
 }
 
-function groupResponsesByStudent(responses: any[]): Array<{
+function groupResponsesByStudent(responses: any[], questions: any[]): Array<{
   student_id: any;
   student_name: string;
-  question: any;
-  response: string;
-}> {
-  const result: Array<{
-    student_id: any;
-    student_name: string;
-    question: any;
+  responses: Array<{
+    question_id: any;
+    question_text: string;
     response: string;
-  }> = []
+  }>;
+}> {
+  const studentMap = new Map()
+  
+  // Create a map of question_id to question_text for quick lookup
+  const questionMap = new Map()
+  for (const question of questions) {
+    // Canvas API might use different field names for question text
+    const questionText = question.question_text || 
+                        question.question_name || 
+                        question.question || 
+                        question.name ||
+                        'Unknown Question'
+    questionMap.set(question.id, questionText)
+  }
   
   for (const submission of responses) {
     const studentId = submission.user_id
     const studentName = submission.user?.name || 'Unknown'
+    
+    // Initialize student entry if not exists
+    if (!studentMap.has(studentId)) {
+      studentMap.set(studentId, {
+        student_id: studentId,
+        student_name: studentName,
+        responses: []
+      })
+    }
     
     // Get the submission history to access the submission_data
     if (submission.submission_history && submission.submission_history.length > 0) {
@@ -80,10 +110,11 @@ function groupResponsesByStudent(responses: any[]): Array<{
               typeof questionData.text === 'string' && 
               questionData.text.startsWith('<p>') && 
               questionData.text.endsWith('</p>')) {
-            result.push({
-              student_id: studentId,
-              student_name: studentName,
-              question: questionData.question_id,
+            
+            const studentEntry = studentMap.get(studentId)
+            studentEntry.responses.push({
+              question_id: questionData.question_id,
+              question_text: questionMap.get(questionData.question_id) || 'Unknown Question',
               response: questionData.text
             })
           }
@@ -92,7 +123,8 @@ function groupResponsesByStudent(responses: any[]): Array<{
     }
   }
   
-  return result
+  // Convert map to array
+  return Array.from(studentMap.values())
 }
 
 async function main() {
@@ -100,10 +132,17 @@ async function main() {
   if (!courseId) throw new Error('Missing required --course <courseId>')
   if (!surveyId) throw new Error('Missing required --id <surveyId>')
 
-  const responses = await getSurveyResponses(courseId, surveyId)
+  // Fetch both questions and responses
+  const [questions, responses] = await Promise.all([
+    getSurveyQuestions(courseId, surveyId),
+    getSurveyResponses(courseId, surveyId)
+  ])
   
-  // Process the responses to extract survey data
-  const surveyResults = groupResponsesByStudent(responses)
+  console.log(`Found ${questions.length} questions for survey ${surveyId}`)
+  console.log('Questions structure:', JSON.stringify(questions.slice(0, 2), null, 2))
+  
+  // Process the responses to extract survey data with question text
+  const surveyResults = groupResponsesByStudent(responses, questions)
   console.log('Survey Results:')
   console.log(JSON.stringify(surveyResults, null, 2))
   
