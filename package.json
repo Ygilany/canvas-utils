@@ -14,7 +14,8 @@
   "description": "",
   "dependencies": {
     "dotenv": "^16.5.0",
-    "node-canvas-api": "^2.0.0"
+    "node-canvas-api": "^2.0.0",
+    "openai": "^5.16.0"
   },
   "devDependencies": {
     "@types/jest": "^29.5.12",
