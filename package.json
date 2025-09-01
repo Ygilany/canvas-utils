@@ -7,7 +7,8 @@
     "create:quiz": "tsx tasks/create-quiz.ts",
     "create:modules": "tsx tasks/create-modules.ts",
     "get:quiz": "tsx tasks/get-quiz.ts",
-    "get:survey-results": "tsx tasks/get-survey-results.ts"
+    "get:survey-results": "tsx tasks/get-survey-results.ts",
+    "generate:emails": "tsx tasks/generate-welcome-emails.ts"
   },
   "author": "",
   "license": "ISC",
