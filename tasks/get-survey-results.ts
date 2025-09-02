@@ -19,18 +19,18 @@ function parseArgs(argv: string[]): Args {
   return args
 }
 
-async function getSurveyQuestions(courseId: string, surveyId: string) {
+export async function getSurveyQuestions(courseId: string, surveyId: string) {
   const questionsResponse = await get(`/courses/${courseId}/quizzes/${surveyId}/questions`)
   if (!questionsResponse.ok) {
     const text = await questionsResponse.text()
     throw new Error(`Failed to fetch survey questions for ${surveyId}: ${questionsResponse.status} ${questionsResponse.statusText} - ${text}`)
   }
   
-  const questions = await questionsResponse.json()
+  const questions = await questionsResponse.json() as any[]
   return questions
 }
 
-async function getSurveyResponses(courseId: string, surveyId: string) {
+export async function getSurveyResponses(courseId: string, surveyId: string) {
   console.log(`Fetching submissions for survey ID: ${surveyId}`)
   
   // First get the submissions list
@@ -44,7 +44,7 @@ async function getSurveyResponses(courseId: string, surveyId: string) {
     throw new Error(`Failed to fetch survey submissions for ${surveyId}: ${submissionsResponse.status} ${submissionsResponse.statusText} - ${text}`)
   }
   
-  const response = await submissionsResponse.json()
+  const response = await submissionsResponse.json() as any
   console.log(`Raw API response for survey ${surveyId}:`, JSON.stringify(response, null, 2))
   
   // Canvas API returns { "quiz_submissions": [...], "submissions": [...] }
@@ -62,7 +62,7 @@ async function getSurveyResponses(courseId: string, surveyId: string) {
   return submissions
 }
 
-function groupResponsesByStudent(responses: any[], questions: any[]): Array<{
+export function groupResponsesByStudent(responses: any[], questions: any[]): Array<{
   student_id: any;
   student_name: string;
   responses: Array<{
